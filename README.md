@@ -9,7 +9,6 @@ Federated Learning of Latent Patient Representations from Multi-Institutional EH
   package installer, runner, and `R/` functions.
 - `python/`: the existing Python simulation supplement, including its original
   README, pinned requirements, runner, and `federated_topic_score/` package.
-- `SOURCE_HASHES.sha256`: checksums for the copied source and documentation files.
 
 The files inside `r/` and `python/` were copied without changes. Generated outputs,
 Python caches, private patient records, manuscript drafts, and review correspondence
